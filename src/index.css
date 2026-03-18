@@ -1,0 +1,125 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen center fix */
+body {
+  font-family: "Inter", sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1b4b, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.container {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 18px;
+  width: 380px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* Input Section */
+.inputSection {
+  display: flex;
+  gap: 10px;
+}
+
+.inputSection input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #334155;
+  color: white;
+}
+
+.inputSection input::placeholder {
+  color: #94a3b8;
+}
+
+/* ADD BUTTON (Purple) */
+.inputSection button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.inputSection button:hover {
+  background: #6d28d9;
+  transform: scale(1.05);
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #334155;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* ACTIVE FILTER (Orange) */
+.filters button.active {
+  background: #f97316;
+  color: white;
+  font-weight: 600;
+}
+
+/* Task List */
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.taskList li {
+  background: #334155;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+.taskList li:hover {
+  transform: scale(1.03);
+  background: #475569;
+}
+
+/* Completed Task */
+.taskList li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}

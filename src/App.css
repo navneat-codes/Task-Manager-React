@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  background: #1e293b;
+  padding: 35px;
+  border-radius: 20px;
+  width: 450px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Input */
+.inputSection {
+  display: flex;
+  gap: 10px;
+}
+
+.inputSection input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.inputSection button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.filters button {
+  background: #334155;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #f97316;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: #cbd5f5;
+}
+
+/* Progress */
+.progressBar {
+  height: 8px;
+  background: #334155;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #f97316, #22c55e);
+  transition: 0.3s;
+}
+
+/* List */
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* Each row */
+.taskList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* Task box */
+.taskContent {
+  display: flex;
+  align-items: center;
+  background: #334155;
+  padding: 12px;
+  border-radius: 10px;
+  flex: 1;
+}
+
+/* Bullet */
+.bullet {
+  width: 8px;
+  height: 8px;
+  background: #f97316;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Text */
+.taskText {
+  color: white;
+}
+
+/* Strike ONLY text */
+.completed .taskText {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Right buttons */
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  margin-left: 10px;
+}
+
+/* Edit */
+.editBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Delete */
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Tick */
+.tick {
+  color: #22c55e;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Edit input */
+.editInput {
+  width: 100%;
+  padding: 5px;
+  border-radius: 6px;
+  border: none;
+}
